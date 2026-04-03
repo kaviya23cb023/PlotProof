@@ -1,0 +1,39 @@
+body {
+  font-family: Arial;
+  background: #f4f6f9;
+  text-align: center;
+}
+
+.container {
+  width: 400px;
+  margin: auto;
+  margin-top: 50px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+#result-box {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+#suggestions {
+  margin-top: 20px;
+  text-align: left;
+}
+
+#suggestions ul {
+  padding-left: 20px;
+}

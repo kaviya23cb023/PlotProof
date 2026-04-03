@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PlotProof</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>PlotProof</h1>
+
+  <!-- ================= LOGIN ================= -->
+  <div id="auth-box" class="card">
+    <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <button class="btn" onclick="login()">Login</button>
+
+    <p id="login-msg" class="msg"></p>
+  </div>
+
+
+  <!-- ================= LAND FORM ================= -->
+  <div id="land-box" class="card" style="display:none;">
+    <h2>Land Verification</h2>
+
+    <input type="text" id="village" placeholder="Enter Village" required>
+    <input type="text" id="survey" placeholder="Enter Survey Number" required>
+
+    <button class="btn" onclick="verifyLand()">Verify Land</button>
+  </div>
+
+
+  <!-- ================= RESULT ================= -->
+  <div id="result-box" class="card result-card"></div>
+
+  <!-- ================= SUGGESTIONS ================= -->
+  <div id="suggestions" class="card suggestion-card"></div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
